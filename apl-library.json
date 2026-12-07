@@ -2,7 +2,7 @@
   "name": "dsinternals",
   "package": "dsinternals",
   "version": "1.0.0",
-  "title": "مكتبة dsinternals — مكتبة dsinternals للغة APL للغة APL",
+  "title": "مكتبة dsinternals للغة APL",
   "description": "مكتبة dsinternals للغة APL. كلمات عربية للغة APL تلف حزمة dsinternals.",
   "entry": "dsinternals_funcs.py",
   "license": "PSF-2.0",
